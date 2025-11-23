@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  /* Variáveis de Fonte (Mantidas) */
+  --font-roboto: var(--font-geist-roboto);
+  
+  /* Cores Base */
+  --background: #ffffff;
+  --foreground: #171717;
+
+  /* --- SUAS CORES PERSONALIZADAS --- */
+  /* Definindo os valores hexadecimais aqui */
+  --GREEN_DARK: #7fa048;
+  --GREEN_MEDIUM: #8da85e;
+  --GRAY_LIGHT: #f4f4f4;
+  --GRAY_BORDER: #cccccc;
+}
+
+@theme inline {
+  /* Mapeando as cores do sistema */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  --color-green-dark: var(--GREEN_DARK);
+  --color-green-medium: var(--GREEN_MEDIUM);
+  --color-gray-light: var(--GRAY_LIGHT);
+  --color-gray-border: var(--GRAY_BORDER);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Roboto", serif;
+}
